@@ -30,3 +30,4 @@ there are 5 weapons but addons can add more
 2. single target
 3. ranged
 4. uses 18 energy per use
+5. arrows don't disappear when they hit a mob, you can recover them
