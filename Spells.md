@@ -2,7 +2,8 @@
 Spell books are items with an active skill that require mana to cast. After a slight delay, holding right-click will cast the spell stored in the book, dealing elemental damage according to the spell element.
 
 ### Extra element damage ![img][pXt] ![img][fXt] ![img][wXt] ![img][lXt]
-Increases elemental damage of the caster.
+Increases elemental damage of the caster.  
+Cast time = 1s.
 1. Provides around 45 seconds of buff duration.
 2. Has a base value that is always added to consequent damage.
 3. Has a percentage scaling value that increases with the player elemental damage.
@@ -13,7 +14,8 @@ Cast time = 0.5s.
 1. The heal amount scales with the casters max health plus a base value.
 
 ### Regenerate ![img][nRg]  
-Restores the health of the caster over time.
+Restores the health of the caster over time.  
+Cast time = 1s.
 1. Buff lasts for 20 seconds.
 2. Every 2 seconds heals by a scaling factor of the casters health regeneration rate plus the base value.
 
