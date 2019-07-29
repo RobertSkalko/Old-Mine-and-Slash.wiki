@@ -1,5 +1,5 @@
 ## Weapon types
-there are 5 weapons
+there are 5 weapons but addons can add more
 
 ### Sword
 1. normal damage ( x1 )
