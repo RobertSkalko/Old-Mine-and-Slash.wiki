@@ -1,45 +1,44 @@
 ## The wizard's dream
-spells use mana to cast, most have elemental variations
+Spell books are items with an active skill that require mana to cast. After a slight delay, holding right-click will cast the spell stored in the book, dealing elemental damage according to the spell element.
 
 ### Extra element damage ![img][pXt] ![img][fXt] ![img][wXt] ![img][lXt]
-Or just elemental buff
-1. only works on caster
-2. around 45 seconds of buff duration
-3. has a base value (always added to damage)
-4. has a scaling value with the players element damage by a percentage
+Increases elemental damage of the caster.
+1. Provides around 45 seconds of buff duration.
+2. Has a base value that is always added to consequent damage.
+3. Has a percentage scaling value that increases with the player elemental damage.
 
 ### Instant heal ![img][nHe]  
-Restores the health of the caster
-1. only works on caster
-2. no duration, it is instant
-3. the heat amount scales with the casters max health plus a base value
+Restores the health of the caster instantly.  
+Cast time = 0.5s.
+1. The heal amount scales with the casters max health plus a base value.
 
 ### Regenerate ![img][nRg]  
-Restores health slowly
-1. only works on caster
-2. lasts for 20 seconds
-3. every 2 seconds heals by a scaling factor of the casters health regeneration rate plus a base
+Restores the health of the caster over time.
+1. Buff lasts for 20 seconds.
+2. Every 2 seconds heals by a scaling factor of the casters health regeneration rate plus the base value.
 
 ### Elemental bolts ![img][pBo] ![img][fBo] ![img][wBo] ![img][lBo]  
-Shoots an elemental projectile
-1. ranged elemental damage
-2. damage is scaled by casters elemental damage plus the base
+Shoots an elemental projectile that damages the first target hit.  
+Cast time = 0.5s.
+1. Damage is scaled by casters elemental damage plus the base value.
 
 ### Elemental nova ![img][pNv] ![img][fNv] ![img][wNv] ![img][lNv]
-1. area of efect
-2. damages all mobs near the caster
-3. damage is scaled by casters elemental resistance plus the base
+Deals damage in an area around the caster.  
+Cast time = 0.5s.
+1. Damages all enemy units in a 5x5 square centered on caster. 
+2. Damage is scaled by casters elemental resistance plus the base value.
 
 ### Elemental explosion ![img][pEx] ![img][fEx] ![img][wEx] ![img][lEx]
-casts a projectile
-1. projectile with area of effect
-2. damage is scaled by casters elemental damage plus the base
+Casts a projectile that explodes on contact.  
+Cast time = 0.75s.
+1. Damages all units in a 3x3 sphere centered on impact point.
+2. damage is scaled by casters elemental damage plus the base value.
 
 ### Elemental Bomb projectile ![img][pBm] ![img][fBm] ![img][wBm] ![img][lBm]
-casts a projectile that explodes after some time
-1. projectile with area of effect
-2. damage is done after some time
-3. damage is scaled by casters elemental damage plus base
+Casts a projectile that explodes after some time.  
+Cast time = 1s.
+1. Damages all units in a 4x4 sphere centered on the projectile.
+2. Damage is scaled by casters elemental damage plus the base value.
 
 
 [pXt]: https://github.com/RobertSkalko/Mine-and-Slash/blob/1.14.4/src/main/resources/assets/mmorpg/textures/items/spells/extra_venom_dmg.png
