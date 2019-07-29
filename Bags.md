@@ -20,7 +20,7 @@ collects and stores maps you pickup
 
 ### Master Bag
 collects and stores everything this mod adds as loot
-1. large storage (each item type has one large chest, with 8 types)
+1. large storage (each item type has one double chest, with 8 types)
 2. when you pickup an item from the ground, if it is compatible with the mod, will go in
 
 ### Auto Salvage Bag
