@@ -46,7 +46,8 @@ Automatically collects and stores the maps you pick up.
 
 ---
 Automatically collects and stores any item you pick up.
----
+---  
+Can be created by combining the Gear Loot Bag, the Currency Bag and the Map Bag.
 1. **Large** storage (Each item type has a double chest, up to 8 types).
 2. Can store any item compatible with this mod.
 3. Has several tabs to access the different types of items.
@@ -70,7 +71,7 @@ Automatically salvages any salvageable items you pick up, converting them into o
 4. Can be upgraded for a bonus salvage chance by combining it with the next tier capacitor.
 5. The material requirements are higher than a Gear Salvage station, but it is portable.
 ---
-![Recipe][SalvageBagRecipe]
+![Recipe][SalvageBagRecipe] ![Upgrade][SalvageBagUpgrade]
 ---
 </details>
 
@@ -80,3 +81,4 @@ Automatically salvages any salvageable items you pick up, converting them into o
 [MapBagRecipe]: https://i.imgur.com/g6ZDkNA.png
 [MasterBagRecipe]: https://i.imgur.com/Nqztn8f.png
 [SalvageBagRecipe]: https://i.imgur.com/8rHzF7u.png
+[SalvageBagUpgrade]: https://i.imgur.com/u9vwyOj.png
