@@ -1,4 +1,4 @@
-## Bags or how not to clutter the inventory
+# Bags or "How not to clutter your inventory"
 
 ## Gear Loot Bag
 
