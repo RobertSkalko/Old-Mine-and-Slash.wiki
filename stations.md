@@ -17,5 +17,5 @@ does not actually craft, it just uses a gear and fuel to generate a new gear
 1. todo
 
 ### gear modify station
-used to apply the resources (like the key of new dawn) to gear or maps
+used to apply the currency (like the key of new dawn) to gear or maps
 1. todo
