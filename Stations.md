@@ -39,7 +39,7 @@ The obtained ores match the item rarity, and the station also has a chance to pr
 ---
 This station allows you to transform gears into other gears.  
 ---  
-Despite its name, the station is not actually used for crafting. It randomizes the gear type and rarity while maintaining the gear level.  
+Despite its name, the station is not actually used for crafting. It randomizes the gear type and rarity while maintaining the gear level. It uses a lot of fuel.
 1. The top slot can hold a capacitor. Currently has no effect.
 2. The lower slot is the fuel input. It will consume any ores you place.
 3. The left area holds the items to transform.
