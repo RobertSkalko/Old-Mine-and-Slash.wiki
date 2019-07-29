@@ -2,7 +2,7 @@
 there are 5 weapons
 
 ### Sword
-1. normal damage( x1 )
+1. normal damage ( x1 )
 2. single target
 3. melee range
 4. uses 3 energy per use
