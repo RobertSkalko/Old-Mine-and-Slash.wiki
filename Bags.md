@@ -1,68 +1,71 @@
 ## Bags or how not to clutter the inventory
 
-<details><summary>Gear Loot Bag</summary>
+## Gear Loot Bag
 
----
-Automatically collects and stores the gear you pick up.
----
+Automatically collects and stores the gear you pick up.  
+
 1. Large storage (double chest).
 2. Can only store gear and weapons.
----
+
+<details><summary>Recipe</summary>
+
 ![Recipe][LootBagRecipe]
----
+
 </details>
 
-
-
-<details><summary>Currency Bag</summary>
-
 ---
-Automatically collects and stores the currency you pick up.
----
+
+## Currency Bag
+
+Automatically collects and stores the currency you pick up.  
+
 1. Large storage (double chest).
-2. Can only store currency items.
----
+2. Can only store currency.
+
+<details><summary>Recipe</summary>
+
 ![Recipe][CurrencyBagRecipe]
----
+
 </details>
 
-
-
-<details><summary>Map Bag</summary>
-
 ---
-Automatically collects and stores the maps you pick up.
----
+
+## Map Bag
+
+Automatically collects and stores the maps you pick up.  
+
 1. Large storage (double chest).
 2. Can only store maps.
----
+
+<details><summary>Recipe</summary>
+
 ![Recipe][MapBagRecipe]
----
+
 </details>
 
-
-
-<details><summary>Master Bag</summary>
-
 ---
-Automatically collects and stores any item you pick up.
----  
-Can be created by combining the Gear Loot Bag, the Currency Bag and the Map Bag.
+
+## Master Bag
+
+Automatically collects and stores any item you pick up.   
+Can be created by combining the Gear Loot Bag, the Currency Bag and the Map Bag.  
+
 1. **Large** storage (Each item type has a double chest, up to 8 types).
 2. Can store any item compatible with this mod.
 3. Has several tabs to access the different types of items.
----
+
+<details><summary>Recipe</summary>
+
 ![Recipe][MasterBagRecipe]
----
+
 </details>
 
-
-
-<details><summary>Auto Salvage Bag</summary>
-
 ---
+
+## Auto Salvage Bag
+
 Automatically salvages any salvageable items you pick up, converting them into ores.
----
+
 1. No storage capabilities.
 2. Needs to be equipped in its special slot to function.
 3. Configurable for all types of items.
@@ -70,9 +73,16 @@ Automatically salvages any salvageable items you pick up, converting them into o
     * To reset the configuration, right-click with this bag while having no items on your off-hand.
 4. Can be upgraded for a bonus salvage chance by combining it with the next tier capacitor.
 5. The material requirements are higher than a Gear Salvage station, but it is portable.
----
-![Recipe][SalvageBagRecipe] ![Upgrade][SalvageBagUpgrade]
----
+
+<details><summary>Recipe</summary>
+
+![Recipe][SalvageBagRecipe]
+
+</details>
+<details><summary>Upgrading</summary>
+
+![Upgrades][SalvageBagUpgrade]
+
 </details>
 
 
