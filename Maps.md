@@ -6,3 +6,12 @@ Maps are a random drop from mobs, by default they are tier 1 and their level is 
 This allows you to activate the maps you have gathered, and sacrifice other maps to increase the Tier or Level of your current map. The maximum tier you can increase your map to is 20.
 
 Whenever you place seeds into the fuel slot (bottom slot) the map device will activate, and you can not modify it anymore.
+
+<details><summary>Recipe</summary>
+
+![Recipe][MapDeviceRecipe]
+</details>
+
+---
+
+##Map device
