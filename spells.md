@@ -18,7 +18,7 @@ restores the health of the caster
 restores health slowly
 1. only works on caster
 2. lasts for 20 seconds
-3. every 2 seconds heals by a scaling factor of the casters health plus a base
+3. every 2 seconds heals by a scaling factor of the casters health regeneration rate plus a base
 
 ### Elemental bolts
 shoots an elemental projectile
