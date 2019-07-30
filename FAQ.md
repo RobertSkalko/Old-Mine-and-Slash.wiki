@@ -11,3 +11,6 @@
 
 ### why doesn't awaken runeword work?
 * you used it on an item with no rune slot
+
+### why can't i do an infusion upgrade?
+* the item needs to be already infused for that
