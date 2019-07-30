@@ -10,4 +10,4 @@ You might notice some additional pieces of equipment. Do not worry too much abou
 * One common ore.
 * A spell of [Instant Healing](https://github.com/RobertSkalko/Mine-and-Slash/wiki/Spells#instant-heal-).
 
-Start with your regular Minecraft gameplay and make sure to kill any enemy mobs you can. However, do not venture too far searching for the perfect base! Hostile mobs will get tougher as you walk away from spawn! If you die or the starting gear breaks, you can craft a [Newbie Gear Bag](https://github.com/RobertSkalko/Mine-and-Slash/wiki/Bags/_edit#newbie-bag), which will generate all the starting gear again.
+Start with your regular Minecraft gameplay and make sure to kill any enemy mobs you can. However, do not venture too far searching for the perfect base! Hostile mobs will get tougher as you walk away from spawn! If you die or the starting gear breaks, you can craft a [Newbie Gear Bag](https://github.com/RobertSkalko/Mine-and-Slash/wiki/Bags/_edit#newbie-bag), which will generate a sword, and 6 random gear items.
