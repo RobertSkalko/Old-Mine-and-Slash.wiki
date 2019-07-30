@@ -1,6 +1,7 @@
 # Weapons
 
-This mod adds a different weapons to the game that interact with the custom HP system described in Combat(TO DO). It is important to note that vanilla weapons will deal close to no damage to enemies while this mod is enabled.  
+This mod adds a different weapons to the game that interact with the custom HP system described in [Combat](https://github.com/RobertSkalko/Mine-and-Slash/wiki/Combat).  
+It is important to note that vanilla weapons will deal close to no damage to enemies while this mod is enabled.  
 
 ## Weapon types
 
