@@ -1,5 +1,17 @@
 # Bags or "How not to clutter your inventory"
 
+## Newbie Bag
+
+Creates the full set of initial gear.
+
+<details><summary>Recipe</summary>
+
+![Recipe][NewbieBagRecipe]
+
+</details>
+
+---
+
 ## Gear Loot Bag
 
 Automatically collects and stores the gear you pick up.  
@@ -86,6 +98,7 @@ Automatically salvages any salvageable items you pick up, converting them into o
 </details>
 
 
+[NewbieBagRecipe]: https://i.imgur.com/jPp6pqt.png
 [LootBagRecipe]: https://i.imgur.com/sTgSsAX.png
 [CurrencyBagRecipe]: https://i.imgur.com/lu4DMbO.png
 [MapBagRecipe]: https://i.imgur.com/g6ZDkNA.png
