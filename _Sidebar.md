@@ -1,4 +1,4 @@
-Getting Started  
+### Getting Started  
 * [Spawning](Spawning)
 * [Interface](UI)
 * [Leveling up](Leveling)
@@ -6,7 +6,7 @@ Getting Started
 * [**FAQ**](1\)-faq)
 
 
-Items  
+### Items  
 * [Gears](Gears)
 * [Weapons](Weapons)
 * [Spells](Spells)
@@ -15,6 +15,6 @@ Items
 * [Runes](Runes)
 
 
-Blocks
+### Blocks
 * [Gear Stations](Stations)
 * [Map device](Maps)
