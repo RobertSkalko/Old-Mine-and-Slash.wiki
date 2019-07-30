@@ -1,0 +1,8 @@
+* [FAQ](1\)-faq)
+* [Combat](Combat)
+* [Weapons](Weapons)
+* [Spells](Spells)
+* [Offhand equipment](offhand-equipment)
+* [Stations](Stations)
+* [Bags](Bags)
+* [Maps](Maps)
