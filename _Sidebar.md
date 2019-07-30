@@ -1,6 +1,6 @@
 ### Getting Started  
 * [Spawning](Spawning)
-* [Interface](UI)
+* [Interface](Interface)
 * [Leveling up](Leveling)
 * [Acquiring resources](Loot)
 * [**FAQ**](1\)-faq)
