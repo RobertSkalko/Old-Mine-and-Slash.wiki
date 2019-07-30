@@ -1,4 +1,4 @@
-**The Mine\&Slash mod adds a couple of new interface elements to your Minecraft screen.**   
+**The Mine\&Slash mod adds new and shiny interface elements!**   
 
 The first addition you will notice are the four resource bars to the sides of your toolbar.  
 * The red bar (top left) indicates your current and maximum **Hitpoints**.
