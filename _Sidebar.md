@@ -1,8 +1,20 @@
-* [FAQ](1\)-faq)
-* [Combat](Combat)
+Getting Started  
+* [Spawning](Spawning)
+* [Interface](UI)
+* [Leveling up](Leveling)
+* [Acquiring resources](Loot)
+* [**FAQ**](1\)-faq)
+
+
+Items  
+* [Gears](Gears)
 * [Weapons](Weapons)
 * [Spells](Spells)
 * [Offhand equipment](offhand-equipment)
-* [Stations](Stations)
-* [Bags](Bags)
-* [Maps](Maps)
+* [Currency](Currency)
+* [Runes](Runes)
+
+
+Blocks
+* [Gear Stations](Stations)
+* [Map device](Maps)
