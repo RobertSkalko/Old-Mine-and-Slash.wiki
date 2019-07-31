@@ -3,7 +3,7 @@
 * [Interface](Interface)
 * [Leveling up](Leveling-Up)
 * [Acquiring resources](Acquiring-Resources)
-* [**FAQ**](1\)-faq)
+* [**FAQ**](FAQ)
 
 
 ### Items  
