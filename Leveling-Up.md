@@ -19,5 +19,8 @@ As you level up you will find that the enemies that once were formidable foes no
 
 > Please note that you will be unable to use gear, weapons and spells that require a level higher than yours.
 
+---  
+
+[<< Previous](Interface) | [Next >>](Acquiring-Resources)
 
 [MobHealth]: https://i.imgur.com/nfG8eok.png
