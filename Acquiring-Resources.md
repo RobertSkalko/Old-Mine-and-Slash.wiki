@@ -27,7 +27,7 @@ The durability added is directly proportional to the amount of ores used as fuel
 
 There is a set of items in Mine\&Slash grouped under the term "[Currency](Currency)(TO DO)". These items are used to add or modify properties on weapons and gear, and are also obtained by killing mobs. At first these might be hard to find, so it is recommended to store a few until you obtain a higher rarity gear.  
 
-When you want to start improving your gears, you will need to craft a [Gear Modify Station](/Stations#gear-modify-station).  
+When you want to start improving your gears, you will need to craft a [Gear Modify Station](Stations#gear-modify-station).  
 
 ---  
 
