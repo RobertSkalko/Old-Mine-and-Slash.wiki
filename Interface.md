@@ -23,5 +23,9 @@ The equipment system also includes the addition of six new slots. The items that
 ![Recipe][GearSlots]
 </details>
 
+---  
+
+[<< Previous](Spawning) | [Next >>](Leveling-Up)
+
 
 [GearSlots]: https://i.imgur.com/FFFsref.png
