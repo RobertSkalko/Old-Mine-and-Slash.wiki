@@ -2,7 +2,7 @@
 * [Spawning](Spawning)
 * [Interface](Interface)
 * [Leveling up](Leveling-Up)
-* [Acquiring resources](Loot)
+* [Acquiring resources](Acquiring-Resources)
 * [**FAQ**](1\)-faq)
 
 
