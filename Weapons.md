@@ -7,23 +7,19 @@ It is important to note that vanilla weapons will deal close to no damage to ene
 
 There are currently 6 types of weapons with different properties and energy costs.  
 
-|                   	| Sword 	| Hammer    	| Axe   	| Staff  	| Bow    	| Crossbow
-|-------------------	|-------	|-----------	|-------	|--------	|--------	|--------
-| Damage multiplier 	| x1    	| x1        	| x2    	| x2     	| x4     	| x2
-| Attack type       	| Melee 	| Melee AoE 	| Melee 	| Ranged 	| Ranged 	| Ranged
-| Energy cost       	| 3     	| 10        	| 9     	| 8.5    	| 18     	| 6.5
+| Weapon          	| Multiplier 	| Attack type 	| Energy cost 	|
+|-------------------	|-------	|-----------	|-------	|
+| Sword                 | x1            | Melee         | 3             |
+| Hammer                | x1            | Melee AoE     | 10            |
+| Axe                   | x2            | Melee         | 9             |
+| Staff                 | x2            | Ranged        | 8.5           |
+| Crossbow              | x2            | Ranged        | 6.5           |
+| Bow                   | x4            | Ranged        | 18            |
 
 
-Weapons can take many vanilla enchants, but some can not be applied and others have no effect. 
+## Weapon enchantments
 
-|		|Weapon		| Effect
-|------------	|--------	|-------
-|Infinity	|Bows		|
-|Flame		|Bows		|Projectile is unaffected, melee attack sets target on fire
-|Mending	|		|Works as expected
-|Power		|Bows		|(Most likely does not work, needs further testing)
-|Unbreaking	|		|(Works as expected?)
-|Punch		|Bows		|
-|Quick Charge	|Crossbows	|Works as expected
-|Pierce		|Crossbows	|Works as expected, but inconsistent
-|Multishot	|Crossbows	|
+It is possible to enchant Mine\&Slash's weapons and gear by following the vanilla procedure. However, due to the reworked combat system, the damage enchantments (_Power, Sharpness, ..._) have no effect on customized weapons.  
+
+
+> This mod does not and will not add custom enchantments.  
