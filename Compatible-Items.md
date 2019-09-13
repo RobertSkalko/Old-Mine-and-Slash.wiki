@@ -19,7 +19,7 @@ Explanation of the structure within these configs:
   "map": {
 
 ##  Entries for each item you're adding compatibility for start with "modID:itemName".
-##  F3+H in game to show Advanced ToolTips is a good method for finding this information.
+##  F3+H in game to show Advanced ToolTips is a good method for finding this.
     "minecraft:stone_axe": {
 
 ##  This is the M&S Item type this item should be treated as.
