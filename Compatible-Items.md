@@ -10,7 +10,7 @@ Note, configs use gson, which means any wrong keys just don't do anything. So ma
 The folder comes with a file inside, CompatibleItems.txt. This file contains nearly all my mod's items as compatible ones. This is more than enough for an example, but if you need more you can always come to [[our discord]](https://discord.gg/3n9KSy) to see what others made.
 
 Explanation of the structure within these configs:
-```##  This section should remain unchanged for the file to funtion properly.
+##  This section should remain unchanged for the file to funtion properly.
 {
   "ConfigType": "compatible_items",
   "version": "1.3",
@@ -63,4 +63,4 @@ Explanation of the structure within these configs:
     }
   },
   "list": []
-}```
+}
