@@ -44,6 +44,7 @@ Explanation of the structure within these configs:
       "randomUniqueUpToTier": 0,
 
 ##  Common 0, Uncommon 1, Rare 2, Epic 3, Legendary 4, Mythic 5
+##  This is IGNORED by Unique Items
       "minRarity": 0,
       "maxRarity": 1,
 
@@ -61,7 +62,6 @@ Explanation of the structure within these configs:
       "uniqueIsRandom": false,
 
 ##  The level range that the items will have when generating stats.
-##  This is IGNORED by Unique Items
       "minLevel": 1,
       "maxLevel": 100,
 
