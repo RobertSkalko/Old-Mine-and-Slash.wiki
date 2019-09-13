@@ -44,13 +44,13 @@ Explanation of the structure within these configs:
 ##  How far from the Players Current Level this item can generate it's level, IF the player is within the minLevel/maxLevel range. If players level is outside this range, the nearest of min/max is used as baseline, then variance.
       "levelVariance": 2,
 
-##  Which specific Unique this item should generate as. [CURRENTLY Unsure of any listing of values]
+##  Which specific Unique this item should generate as. A full list of these can be found in ..config/Mine and Slash/tutorials/UniqueItemGUIDS-TUTORIAL.txt
       "uniqueId": "",
 
 ##  Wether uniques are random or not
       "uniqueIsRandom": false,
 
-##  The level range that the items will have if craftable. IF dropsAsLoot=TRUE, also determines levels of mobs that will drop it.
+##  The level range that the items will have when generating stats.
       "minLevel": 1,
       "maxLevel": 100,
 
