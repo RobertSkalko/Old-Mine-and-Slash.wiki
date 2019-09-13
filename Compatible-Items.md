@@ -40,7 +40,7 @@ Explanation of the structure within these configs:
       "normalItemWeight": 749,
       "runedItemWeight": 250,
 
-##  If the Uniques for this item are Random, Max: 10
+##  If the Uniques for this item are Random, Max: 20
       "randomUniqueUpToTier": 0,
 
 ##  Common 0, Uncommon 1, Rare 2, Epic 3, Legendary 4, Mythic 5
