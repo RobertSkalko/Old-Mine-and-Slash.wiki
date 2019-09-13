@@ -10,26 +10,32 @@ Note, configs use gson, which means any wrong keys just don't do anything. So ma
 The folder comes with a file inside, CompatibleItems.txt. This file contains nearly all my mod's items as compatible ones. This is more than enough for an example, but if you need more you can always come to [[our discord]](https://discord.gg/3n9KSy) to see what others made.
 
 Explanation of the structure within these configs:
-##  This section should remain unchanged for the file to funtion properly.
+```
+##  This section should remain unchanged for the file to function properly.
 {
   "ConfigType": "compatible_items",
   "version": "1.3",
   "enabled": true,
   "map": {
 
-##  Entries for each item you're adding compatibility for start with "modID:itemName".  F3+H in game to show Advanced ToolTips is a good method for finding this information.
+##  Entries for each item you're adding compatibility for start with "modID:itemName".
+##  F3+H in game to show Advanced ToolTips is a good method for finding this information.
     "minecraft:stone_axe": {
 
-##  This is the M&S Item type this item should be treated as.  This setting determines the 'Activation'/'Attack' and Energy Cost.  A full list of these can be found in ..config/Mine and Slash/tutorials/GearTypeGUIDS-TUTORIAL.txt.
+##  This is the M&S Item type this item should be treated as.
+##  This setting determines the 'Activation'/'Attack' and Energy Cost.
+##  A full list of these can be found in
+##   ..config/Mine and Slash/tutorials/GearTypeGUIDS-TUTORIAL.txt.
       "itemType": "Axe",
 
-##  Pretty Simple. Suggested to set for false for anything that can be crafted, especially low-tier (wooden/stone) gear, for balance purposes
+##  Pretty Simple. Suggested to set for false for anything that can be crafted,
+##  especially low-tier (wooden/stone) gear, for balance purposes
       "isSalvagable": false,
 
 ##  Weight value used to determine if this item is *the loot drop* for a weighted roll
       "dropWeight": 1000,
 
-##  These values combine to form a pool of relative chance based on their weight.  (ex - Unique 0.1%, Runed 25%, Normal 74.9%)
+##  These values combine to form a pool of relative chance based on their weight.
       "uniqueItemWeight": 1,
       "normalItemWeight": 749,
       "runedItemWeight": 250,
@@ -37,24 +43,30 @@ Explanation of the structure within these configs:
 ##  If the Uniques for this item are Random, Max: 10
       "randomUniqueUpToTier": 0,
 
-##  Common 0, Uncommon 1, Rare 2, Epic 3, Legendary 4, Mythic 5 - MUST BE maxRarity => minRarity
+##  Common 0, Uncommon 1, Rare 2, Epic 3, Legendary 4, Mythic 5
       "minRarity": 0,
       "maxRarity": 1,
 
-##  How far from the Players Current Level this item can generate it's level, IF the player is within the minLevel/maxLevel range. If players level is outside this range, the nearest of min/max is used as baseline, then variance.
+##  How far from the Players Current Level this item can generate it's level,
+##  IF the player is within the minLevel/maxLevel range. If players level is
+##  outside this range, the nearest of min/max is used as baseline, then variance.
       "levelVariance": 2,
 
-##  Which specific Unique this item should generate as. A full list of these can be found in ..config/Mine and Slash/tutorials/UniqueItemGUIDS-TUTORIAL.txt
+##  Which specific Unique this item should generate as.
+##  A full list of these can be found in
+##   ..config/Mine and Slash/tutorials/UniqueItemGUIDS-TUTORIAL.txt
       "uniqueId": "",
 
-##  Wether uniques are random or not
+##  Whether uniques are random or not
       "uniqueIsRandom": false,
 
 ##  The level range that the items will have when generating stats.
       "minLevel": 1,
       "maxLevel": 100,
 
-##  Should this Drop as loot? IF it does, does it only acquire Stats when it does so?   These settings combined, can make crafted versions still have no stats. 
+##  Should this Drop as loot?
+## IF it does, does it only acquire Stats when it does so?
+##  These settings combined, can make crafted versions still have no stats. 
       "statsAddedOnlyOnDrop": true,
       "dropsAsLoot": true
 	  },
