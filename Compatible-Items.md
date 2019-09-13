@@ -61,6 +61,7 @@ Explanation of the structure within these configs:
       "uniqueIsRandom": false,
 
 ##  The level range that the items will have when generating stats.
+##  This is IGNORED by Unique Items
       "minLevel": 1,
       "maxLevel": 100,
 
