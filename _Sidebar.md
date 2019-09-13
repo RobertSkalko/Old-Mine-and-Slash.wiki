@@ -13,6 +13,7 @@
 * [Offhand equipment](offhand-equipment)
 * [Currency](Currency)
 * [Runes](Runes)
+* [Adding Items](Compatible-Items)
 
 
 ### Blocks
