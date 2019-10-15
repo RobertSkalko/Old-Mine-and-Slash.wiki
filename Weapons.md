@@ -7,14 +7,15 @@ It is important to note that vanilla weapons will deal close to no damage to ene
 
 There are currently 6 types of weapons with different properties and energy costs.  
 
-| Weapon          	| Multiplier 	| Attack type 	| Energy cost 	|
-|-------------------	|-------	|-----------	|-------	|
-| Sword                 | x1            | Melee         | 3             |
-| Hammer                | x1            | Melee AoE     | 10            |
-| Axe                   | x2            | Melee         | 9             |
-| Staff                 | x2            | Ranged        | 8.5           |
-| Crossbow              | x2            | Ranged        | 6.5           |
-| Bow                   | x4            | Ranged        | 18            |
+| Weapon          	| Multiplier 	| Attack type 	| Energy cost 	| Mana cost 	|
+|-------------------	|-------	|-----------	|-------	| --------- 	|
+| Sword                 | x1            | Melee         | 2             | 0      	|
+| Hammer                | x1            | Melee AoE     | 10            | 0     	|
+| Axe                   | x2            | Melee         | 8             | 0     	|
+| Staff                 | x2            | Ranged        | 6             | 3     	|
+| Crossbow              | x2            | Ranged        | 6             | 0     	|
+| Bow                   | x4            | Ranged        | 18            | 0     	|
+| Wand                  | x1            | Ranged AoE    | 2             | 2     	|
 
 
 ## Weapon enchantments
