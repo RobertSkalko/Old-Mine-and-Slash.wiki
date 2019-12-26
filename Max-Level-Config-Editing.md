@@ -1,6 +1,6 @@
 For mobs to be higher level than the default, you need to edit:
 
-config\Mine and Slash\ModDamageWhitelist.txt > MAXIMUM_MOB_LEVEL
+config\Mine and Slash\DimensionConfigs.txt > MAXIMUM_MOB_LEVEL
 
 config\Mine and Slash\ModEntityConfigs.txt > MAX_LEVEL
 
