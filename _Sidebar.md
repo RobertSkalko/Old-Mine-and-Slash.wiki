@@ -19,3 +19,6 @@
 ### Blocks
 * [Gear Stations](Stations)
 * [Map device](Maps)
+
+### API
+* [How to add built-in support](MineandSlashAPI)
