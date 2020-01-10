@@ -21,4 +21,4 @@
 * [Map device](Maps)
 
 ### API
-* [How to add built-in support](MineandSlashAPI)
+* [Mine and Slash API](MineandSlashAPI)
