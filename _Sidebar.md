@@ -20,5 +20,5 @@
 * [Gear Stations](Stations)
 * [Map device](Maps)
 
-### API
+### Compatibility
 * [Mine and Slash API](MineandSlashAPI)
