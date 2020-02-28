@@ -21,4 +21,4 @@
 * [Map device](Maps)
 
 ### Compatibility
-* [Mine and Slash API](MineandSlashAPI)
+* [Compatibility](Compatibility)
