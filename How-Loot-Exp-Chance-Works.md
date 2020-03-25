@@ -2,7 +2,7 @@ Here's the simple explanation, to get loot you need to:
 
 * kill hostile mobs (some mod's hostile mobs don't count because they don't code them like vanilla minecraft does, these need to be configured separately)
 * kill mobs close to your level (5 levels distance at most, otherwise there might be drop penalties)
-* use your own damage to kill the mob (don't use enviromental damage, mob farms, pets etc)
+* use your own damage to kill the mob (don't use enviromental damage, mob farms, pets etc), to be sure you're using your own damage, the damage needs to do Mine and Slash damage number particles. 
 
 
 For more in depth:
