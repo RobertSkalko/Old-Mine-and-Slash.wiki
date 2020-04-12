@@ -1,8 +1,9 @@
 # Bags or "How not to clutter your inventory"
 
 ## Newbie Bag
+![Image of Newbie Gear Bag](https://i.imgur.com/l988owF.png)
 
-Creates the full set of initial gear.
+Creates the full set of initial gear: a sword and 6 random gear items.
 
 <details><summary>Recipe</summary>
 
