@@ -1,28 +1,23 @@
-**The Mine\&Slash mod adds new and shiny interface elements!**   
+Let's analyze the interface added by this mod.
 
-The first addition you will notice are the four resource bars to the sides of your toolbar.  
-* The red bar (top left) indicates your current and maximum **Hitpoints**.
-* The yellow bar (bottom left) displays the **Experience** required to level up.
-* The green bar (top right) displays your current **Energy**. Energy is used to perform weapon attacks.
-* The blue bar (bottom right) displays your current **Mana**. Mana is used to cast spells.
+First things first, there are four resource bars added. The actual placement in the image is different from default and can be amended in the config.
 
-![Mine and Slash In Game Interface](https://i.imgur.com/i3wqZoG.png)
----
-The equipment system also includes the addition of six new slots. The items that can be held in these slots add different stats to the player, increasing the offensive and defensive power. The extended UI can be accessed by opening your inventory and clicking on the button next to your character, or via hotkey (Default: **G**).  
+![](ResourceBars)
 
-1. Button to display or hide the additional slots.
-2. Bracelet slot.
-3. Charm slot.
-4. Necklace slot.
-5. Ring slots.
-6. [Salvage Bag](Bags#auto-salvage-bag) slot.
+* The red bar (by default, top left) indicates your current and maximum **Hitpoints**.
+* The yellow bar (by default, bottom left) displays the **Experience** needed to level up.
+* The green bar (by default, top right) displays your current **Energy**. Energy is expended to perform weapon attacks.
+* The blue bar (by default, bottom right) displays your current **Mana**. Mana is used to cast spells.
 
+The equipment system also includes the addition of six new slots. The items that can be held in these slots add different attributes to the player, increasing the offensive and defensive power. The extended UI can be accessed by opening your inventory and clicking on the button next to your character, or via hotkey (Default: **G**).
+Button to display or hide the additional slots.
+1. Bracelet slot.
+2. Charm slot.
+3. Necklace slot.
+4. Ring slots.
+5. Salvage Bag slot.
 
-
-<details><summary>Image reference</summary>
-
-![Recipe][GearSlots]
-</details>
+![](GearSlots)
 
 ---  
 
@@ -30,3 +25,4 @@ The equipment system also includes the addition of six new slots. The items that
 
 
 [GearSlots]: https://i.imgur.com/FFFsref.png
+[ResourceBars]: https://camo.githubusercontent.com/fce6125b6763fd06be4cc0c06b9230e183f881e6/68747470733a2f2f692e696d6775722e636f6d2f693377715a6f472e706e67
