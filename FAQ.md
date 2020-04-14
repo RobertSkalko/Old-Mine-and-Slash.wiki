@@ -10,5 +10,3 @@
 ### Why doesn't awaken runeword work?
 * You need to use it on a runed item where you inserted the runes listed on the awaken runeword item.
 
-### Why can't I do an infusion upgrade?
-* The item needs to be already infused for that (See [Infusions](Currency#infusions)).
