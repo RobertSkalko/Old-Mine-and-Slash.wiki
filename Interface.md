@@ -2,7 +2,7 @@ Let's analyze the interface added by this mod.
 
 First things first, there are four resource bars added. The actual placement in the image is different from default and can be amended in the config.
 
-![](ResourceBars)
+![](https://camo.githubusercontent.com/fce6125b6763fd06be4cc0c06b9230e183f881e6/68747470733a2f2f692e696d6775722e636f6d2f693377715a6f472e706e67)
 
 * The red bar (by default, top left) indicates your current and maximum **Hitpoints**.
 * The yellow bar (by default, bottom left) displays the **Experience** needed to level up.
@@ -17,12 +17,8 @@ Button to display or hide the additional slots.
 4. Ring slots.
 5. Salvage Bag slot.
 
-![](GearSlots)
+![](https://i.imgur.com/FFFsref.png)
 
 ---  
 
 [<< Previous](Spawning) | [Next >>](Leveling-Up)
-
-
-[GearSlots]: https://i.imgur.com/FFFsref.png
-[ResourceBars]: https://camo.githubusercontent.com/fce6125b6763fd06be4cc0c06b9230e183f881e6/68747470733a2f2f692e696d6775722e636f6d2f693377715a6f472e706e67
