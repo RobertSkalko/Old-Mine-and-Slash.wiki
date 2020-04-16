@@ -20,5 +20,6 @@
 * [Gear Stations](Stations)
 * [Map device](Maps)
 
-### Compatibility
+### Addons
+* [How to make Addons for Mine and Slash](How-to-make-Addons-for-Mine-and-Slash)
 * [Compatibility](Compatibility)
