@@ -7,7 +7,7 @@ FIRST THING TO DO is to open the latest log and check if the error has a mod nam
 `java.lang.ClassCastException: net.minecraft.entity.monster.ZombieEntity cannot be cast to net.minecraft.entity.player.PlayerEntity
 	at com.robertx22.mine_and_slash.dimensions.blocks.DungeonPortalBlock.onEntityCollision(DungeonPortalBlock.java:67) ~[?:?] {re:classloading}`
 
-You can see the first thing in the error is "mine_and_slash" code. So it's fine to report it to the dev.If you see more than 1 mod name then it's possible it could be any of them, but it's usually the fault of the mod closest to the error.
+You can see the first thing in the error is "mine_and_slash" code. So it's fine to report it to the dev. If you see more than 1 mod name then it's possible it could be any of them, but it's usually the fault of the mod closest to the error.
 
 If you can't see any mod name near the error log then it's more complicated. In that case do the following.
 
