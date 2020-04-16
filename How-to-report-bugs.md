@@ -23,9 +23,9 @@ If you can't see any mod name near the error log then it's more complicated. In 
 
 If it's not any of the random mods, then it's more complicated. You can then try the nuclear option:
 
-Option 1) Remove all mods except the one you think is causing the issue (and that mod's libraries), and see if the problem is still there. If the problem is gone, then that probably means you're right
+**Option 1)** Remove all mods **except** the one you think is causing the issue (and that mod's libraries), and see if the problem is still there. If the problem is gone, then that probably means you're right
 
-Option 2) Remove only that mod which you think is causing an issue. If the issue is gone, it's probably that mod. 
+**Option 2)** Remove **only** that mod which you think is causing an issue. If the issue is gone, it's probably that mod. 
 
 Both of these options separately just make it likely you found out the culprit, but you can only be sure if you use both and they are both right.
 
