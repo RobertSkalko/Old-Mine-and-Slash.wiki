@@ -30,6 +30,6 @@ If you find the vanilla enchanting system progression of sharpness 1 > sharpness
 * you can add their damage types to damage whitelist. This effectively causes them "true damage", meaning it will do same damage to a LVL 1 and a max level strongest mob in the game. 
 * if magic mod uses wands, you can add wands as compatible items. Then the magic spells could count as normal weapon hits.
 
-**To make mobs (entities) compatible you usually have to do nothing, they should be automatically good. But sometimes they aren't, so you'd have to edit the entity configs and set their loot rates. (sometimes mods make their zombies extend from the animal class so they count as animals and drop no loot).
+**To make mobs (entities) compatible** you usually have to do nothing, they should be automatically good. But sometimes they aren't, so you'd have to edit the entity configs and set their loot rates. (sometimes mods make their zombies extend from the animal class so they count as animals and drop no loot).
 
 Mine and Slash additionally have quite a lot of features that are for datapacks, meaning you can revise them to your liking, add new or dispose of existing items.
