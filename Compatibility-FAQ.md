@@ -10,6 +10,7 @@ If you find the vanilla enchanting system progression of sharpness 1 > sharpness
 * Mine and Slash overrides ENTITY vs ENTITY damage, entities are zombies, players, sheep, etc. Anything else is called ENVIRONMENTAL damage.
 * SHARPNESS doesn't achieve anything.
 * DAMAGE ENCHANTS don't achieve anything.
+* STRENGTH POTIONS do nothing.
 * ARMOR values ONLY work against ENVIRONMENTAL damage, there's a separate armor stat that works against entity damage.
 * SHIELDS currently don't block full damage always, but depend on block strength stat, if the block strength is high enough, it will block the damage fully.
 
