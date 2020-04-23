@@ -27,4 +27,4 @@ When you want to start improving your gears, you will need to craft a [Gear Modi
 
 ---  
 
-[<< Previous](Leveling-up) | [FAQ >>](FAQ)
+[<< Previous](Leveling-up)
