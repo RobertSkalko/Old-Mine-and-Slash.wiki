@@ -8,7 +8,7 @@ When you initially make a Mine and Slash world, you will typically start with a 
 
 ![Starting Gear](https://i.imgur.com/oaxqfsr.png)
 
-Go through the classic Vanilla stuff and try killing you venture out from spawn so it's universally recommended you don't go out trying to find the best spot for a house right from the get-go. If you die or your equipment breaks, you can make a Newbie Gear Bag, which will give you the same items as listed above. 
+If you die or your equipment breaks, you can make a Newbie Gear Bag, which will give you the same items as listed above. 
 
 Here is the recipe for the Newbie Gear Bag. 
 <details><summary>Recipe</summary>
