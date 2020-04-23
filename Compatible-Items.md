@@ -1,79 +1,65 @@
-In config\Mine and Slash\compatible_items folder you can add as many files as you want for these compatible item configs, as long as they are correctly done, they will get added and there will be a message in your log file confirming it. 
+### Auto Compatibility 
+To enable the Auto Compatibility feature of Mine and Slash, you simply need to edit the `MineAndSlash-Server.toml` located in your world save `serverconfig`
 
-If yours aren't getting added, check these things first:
-
-1) Google json validator and copy paste the file text, check for errors. Or just go here https://jsonformatter.curiousconcept.com/
-2) If there aren't any errors, make sure you actually have compatible items enabled in the common config.
-
-Note, configs use gson, which means any wrong keys just don't do anything. So make sure in game that things work, especially if it's an old config, some names might have changed.
-
-The folder comes with a file inside, CompatibleItems.txt. This file contains nearly all my mod's items as compatible ones. This is more than enough for an example, but if you need more you can always come to [[our discord]](https://discord.gg/3n9KSy) to see what others made.
-
-Explanation of the structure within these configs:
+You'll want to enable 
+```toml
+USE_COMPATIBILITY_ITEMS = true
 ```
-##  This section should remain unchanged for the file to function properly.
-{
-  "ConfigType": "compatible_items",
-  "version": "1.3",
-  "enabled": true,
-  "map": {
+and then edit
+```toml
+	[SERVER.AUTO_ITEM_COMPATIBILITY]
+		#Used in power level calculation. Total stats of an item are capped to this value to prevent the median being offset too much by god items.
+		#Range: 0 ~ 100000
+		MAX_TOTAL_STATS = 200
+		#This automatically makes items compatible that i can recognize automatically, meaning they extend from vanilla classes.
+		ENABLE_AUTOMATIC_COMPATIBLE_ITEMS = false
+		#Range: 0 ~ 100000
+		MAX_SINGLE_STAT_VALUE = 50
 
-##  Entries for each item you're adding compatibility for start with "modID:itemName".
-##  F3+H in game to show Advanced ToolTips is a good method for finding this.
-    "minecraft:stone_axe": {
+		[SERVER.AUTO_ITEM_COMPATIBILITY.BEST]
+			#Range: 0 ~ 4
+			MAX_RARITY = 4
+			#Range: 0 ~ 4
+			MIN_RARITY = 1
+			CAN_BE_SALVAGED = false
+			#Range: 0.0 ~ 1.0
+			POWER_REQ = 0.800000011920929
+			#Range: > 0
+			MAX_LEVEL = 2147483647
 
-##  This is the M&S Item type this item should be treated as.
-##  This setting determines the 'Activation'/'Attack' and Energy Cost.
-##  A full list of these can be found in
-##   ..config/Mine and Slash/tutorials/GearTypeGUIDS-TUTORIAL.txt.
-      "itemType": "Axe",
+		[SERVER.AUTO_ITEM_COMPATIBILITY.HORRIBLE]
+			#Range: 0 ~ 4
+			MAX_RARITY = 0
+			#Range: 0 ~ 4
+			MIN_RARITY = 0
+			CAN_BE_SALVAGED = false
+			#Range: 0.0 ~ 1.0
+			POWER_REQ = 0.0
+			#Range: > 0
+			MAX_LEVEL = 20
 
-##  Pretty Simple. Suggested to set for false for anything that can be crafted,
-##  especially low-tier (wooden/stone) gear, for balance purposes
-      "isSalvagable": false,
+		[SERVER.AUTO_ITEM_COMPATIBILITY.TRASH]
+			#Range: 0 ~ 4
+			MAX_RARITY = 2
+			#Range: 0 ~ 4
+			MIN_RARITY = 0
+			CAN_BE_SALVAGED = false
+			#Range: 0.0 ~ 1.0
+			POWER_REQ = 0.029999999329447746
+			#Range: > 0
+			MAX_LEVEL = 40
 
-##  Weight value used to determine if this item is *the loot drop* for a weighted roll
-      "dropWeight": 1000,
+		[SERVER.AUTO_ITEM_COMPATIBILITY.NORMAL]
+			#Range: 0 ~ 4
+			MAX_RARITY = 4
+			#Range: 0 ~ 4
+			MIN_RARITY = 0
+			CAN_BE_SALVAGED = false
+			#Range: 0.0 ~ 1.0
+			POWER_REQ = 0.30000001192092896
+			#Range: > 0
+			MAX_LEVEL = 80
+```
 
-##  These values combine to form a pool of relative chance based on their weight.
-      "uniqueItemWeight": 1,
-      "normalItemWeight": 749,
-      "runedItemWeight": 250,
 
-##  If the Uniques for this item are Random, Max: 20
-      "randomUniqueUpToTier": 0,
-
-##  Common 0, Uncommon 1, Rare 2, Epic 3, Legendary 4, Mythic 5
-##  This is IGNORED by Unique Items
-      "minRarity": 0,
-      "maxRarity": 1,
-
-##  How far from the Players Current Level this item can generate it's level,
-##  IF the player is within the minLevel/maxLevel range. If players level is
-##  outside this range, the nearest of min/max is used as baseline, then variance.
-      "levelVariance": 2,
-
-##  Which specific Unique this item should generate as.
-##  A full list of these can be found in
-##   ..config/Mine and Slash/tutorials/UniqueItemGUIDS-TUTORIAL.txt
-      "uniqueId": "",
-
-##  Whether uniques are random or not
-      "uniqueIsRandom": false,
-
-##  The level range that the items will have when generating stats.
-      "minLevel": 1,
-      "maxLevel": 100,
-
-##  Should this Drop as loot?
-## IF it does, does it only acquire Stats when it does so?
-##  These settings combined, can make crafted versions still have no stats. 
-      "statsAddedOnlyOnDrop": true,
-      "dropsAsLoot": true
-	  },
-    "minecraft:stone_axe": {
-	--Entries as above, clipped for example--
-    }
-  },
-  "list": []
-}
+### Datapack
