@@ -6,6 +6,12 @@
 * The green bar (by default, top right) displays your current **Energy**. Energy is expended to perform weapon attacks.
 * The blue bar (by default, bottom right) displays your current **Mana**. Mana is used to cast spells.
 
+### Spell Hotbar
+
+![](https://i.imgur.com/HRqZA7I.png)
+
+This is the Spell Hotbar, located on the left side of your screen. Here you can see what spells you have on your current hotbar. To use the spells, you must use the correct key bind for the slot. By default this **Shift+ 1-5** with the _1-5_ corresponding to the slot of the spell bar with the top one being 1 and going down to 5. 
+
 ### Main Hub
 
 ![](https://i.imgur.com/DFfUv86.png)
