@@ -17,8 +17,7 @@
 * [Runes](Runes)
 
 ### Blocks
-* [Gear Stations](Stations)
-* [Map device](Maps)
+* [Stations](Stations)
 
 ### Addons
 * [How to make Addons for Mine and Slash](How-to-make-Addons-for-Mine-and-Slash)
