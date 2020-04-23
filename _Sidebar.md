@@ -13,7 +13,7 @@
 * [Armor](Armor)
 * [Weapons](Weapons)
 * [Offhand equipment](offhand-equipment)
-* [Other Items}(Interface#compendium)
+* [Other Items](Interface#compendium)
 
 ### Blocks
 * [Stations](Stations)
