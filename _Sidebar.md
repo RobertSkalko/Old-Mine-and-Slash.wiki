@@ -10,13 +10,11 @@
 * [Acquiring resources](Acquiring-Resources)
 
 ### Items  
-* [Gear](Gears)
+* [Armor](Armor)
 * [Weapons](Weapons)
-* [Spells](Spells)
 * [Offhand equipment](offhand-equipment)
 * [Currency](Currency)
 * [Runes](Runes)
-
 
 ### Blocks
 * [Gear Stations](Stations)
