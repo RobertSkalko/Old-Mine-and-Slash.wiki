@@ -10,7 +10,7 @@
 * [Acquiring resources](Acquiring-Resources)
 
 ### Items  
-* [Gears](Gears)
+* [Gear](Gears)
 * [Weapons](Weapons)
 * [Spells](Spells)
 * [Offhand equipment](offhand-equipment)
