@@ -48,7 +48,7 @@ Here you will put your stat points you gain from leveling into your various stat
 
 ### Spells  
 
-![](https://i.imgur.com/DFfUv86.png)
+![](https://i.imgur.com/4MJjGGq.png)
 
 Here you will find the various Schools of spells you can unlock and level.
 
