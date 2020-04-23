@@ -1,3 +1,5 @@
+### [Home](https://github.com/RobertSkalko/Mine-and-Slash/wiki)
+
 ### FAQ 
 * [**General FAQ**](FAQ)
 * [**Compatibility FAQ**](Compatibility-FAQ)
