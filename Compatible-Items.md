@@ -63,3 +63,11 @@ and then edit
 
 
 ### Datapack
+
+To start, I suggest reading [HERE](https://minecraft.gamepedia.com/Tutorials/Creating_a_data_pack) on how to get a basic datapack created. Once you have that set up to easily get the basic needed jsons, you simply load up Mine and Slash along side the mods you wish to make compatible and run the command: `/slash generate compatible_items modid` for each mod you wish to add. 
+
+This will create a set of folders with the jsons located in `~/config/Mine and Slash/generated/`. Take the folder for each modid and move it to your datapacks data folder, first creating the following path in the data folder like so `mmorpg/compatible_items/` and putting them in the `compatible_items` folder. The modded items will now have built-in compatibility with Mine and Slash as per the configurations you edited in the jsons.
+
+### In An Addon or Your own Mod
+
+Do this do, just follow the instructions here [Adding Compatibility in Your Mod](Adding-Compatibility-in-Your-Mod)
