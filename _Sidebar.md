@@ -19,5 +19,5 @@
 * [Stations](Stations)
 
 ### Addons
-* [How to make Addons for Mine and Slash](How-to-make-Addons-for-Mine-and-Slash)
+* [How to add Mine and Slash to your IDE](How-to-add-Mine-and-Slash-to-your-IDE)
 * [Adding Compatibility in Your Mod](Adding-Compatibility-in-Your-Mod)
