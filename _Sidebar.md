@@ -3,8 +3,8 @@
 * [Interface](Interface)
 * [Leveling up](Leveling-Up)
 * [Acquiring resources](Acquiring-Resources)
-* [**FAQ**](FAQ)
-
+* [**General FAQ**](FAQ)
+* [**Compatibility FAQ**](Compatibility-FAQ)
 
 ### Items  
 * [Gears](Gears)
