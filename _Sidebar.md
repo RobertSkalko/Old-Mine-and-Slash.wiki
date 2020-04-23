@@ -1,10 +1,12 @@
+### FAQ 
+* [**General FAQ**](FAQ)
+* [**Compatibility FAQ**](Compatibility-FAQ)
+
 ### Getting Started  
 * [Spawning](Spawning)
 * [Interface](Interface)
 * [Leveling up](Leveling-Up)
 * [Acquiring resources](Acquiring-Resources)
-* [**General FAQ**](FAQ)
-* [**Compatibility FAQ**](Compatibility-FAQ)
 
 ### Items  
 * [Gears](Gears)
