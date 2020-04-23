@@ -20,4 +20,4 @@
 
 ### Addons
 * [How to make Addons for Mine and Slash](How-to-make-Addons-for-Mine-and-Slash)
-* [Compatibility](Compatibility)
+* [Adding Compatibility in Your Mod](Adding-Compatibility-in-Your-Mod)
