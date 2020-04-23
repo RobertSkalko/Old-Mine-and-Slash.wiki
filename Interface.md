@@ -58,7 +58,7 @@ Here you will find the talent tree, where you can unlock extra stats, bonuses an
 
 Here you can find a list of the various Unique Items in the game*, Runes, Awakend Runeswords, Currency items, and Prefixs/Suffixes that can appear on items*.
 
-_* This will include items added from mods that add Unique gear. 
+_* This will include items added from mods that add Unique gear._
 
 ---  
 
