@@ -1,6 +1,7 @@
 ### FAQ 
 * [**General FAQ**](FAQ)
 * [**Compatibility FAQ**](Compatibility-FAQ)
+* [Making Vanilla/Mod Items Compatible](Compatible-Items)
 
 ### Getting Started  
 * [Spawning](Spawning)
@@ -15,7 +16,6 @@
 * [Offhand equipment](offhand-equipment)
 * [Currency](Currency)
 * [Runes](Runes)
-* [Making Vanilla/Mod Items Compatible](Compatible-Items)
 
 
 ### Blocks
