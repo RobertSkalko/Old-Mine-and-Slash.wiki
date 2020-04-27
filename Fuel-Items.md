@@ -1,3 +1,5 @@
+OUTDATED
+
 ## Mine and Slash station fuels
 
 | Item          | Fuel value |
