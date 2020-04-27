@@ -1,3 +1,5 @@
+1.12. only, if anyone wants you can re-do this for 1.15
+
 ## The wizard's dream
 Spell books are items with an active skill that require mana to cast. After a slight delay, holding right-click will cast the spell stored in the book, dealing elemental damage according to the spell element.
 
