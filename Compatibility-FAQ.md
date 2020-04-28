@@ -37,3 +37,4 @@ Mine and Slash additionally have quite a lot of features that are for datapacks,
 **WARNING!**
 Not all mods can be made compatible! The way auto compatibility works is I take vanilla damage values of the weapon and determine if it's among the crappier or better ones in the game. Then i give it mine and slash stats, effectively overriding whatever damage values the weapon has with the mine and slash system. This means that mods that don't use vanilla damage won't be auto compatible. 
 There's also a problem with some thrown weapons, most should work but some won't. 
+I won't be adding mod-specific compatibility at all. It works fine enough for all the uses I want to support.
