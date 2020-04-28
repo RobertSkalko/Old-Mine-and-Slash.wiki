@@ -33,3 +33,7 @@ If you find the vanilla enchanting system progression of sharpness 1 > sharpness
 **To make mobs (entities) compatible** you usually have to do nothing, they should be automatically good. But sometimes they aren't, so you'd have to edit the entity configs and set their loot rates. (sometimes mods make their zombies extend from the animal class so they count as animals and drop no loot).
 
 Mine and Slash additionally have quite a lot of features that are for datapacks, meaning you can revise them to your liking, add new or dispose of existing items.
+
+**WARNING!**
+Not all mods can be made compatible! The way auto compatibility works is I take vanilla damage values of the weapon and determine if it's among the crappier or better ones in the game. Then i give it mine and slash stats, effectively overriding whatever damage values the weapon has with the mine and slash system. This means that mods that don't use vanilla damage won't be auto compatible. 
+There's also a problem with some thrown weapons, most should work but some won't. 
