@@ -15,7 +15,6 @@ There are currently 6 types of weapons with different properties and energy cost
 | Staff                 | x2            | Ranged        | 6             | 3     	|
 | Crossbow              | x2            | Ranged        | 6             | 0     	|
 | Bow                   | x4            | Ranged        | 18            | 0     	|
-| Wand                  | x1            | Ranged AoE    | 2             | 2     	|
 
 
 ## Weapon enchantments
