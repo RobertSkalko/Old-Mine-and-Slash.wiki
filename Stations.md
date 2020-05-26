@@ -3,7 +3,7 @@
 The different station blocks allow the players to interact with most of the modded objects in several ways.  
 
 ## Map Device
-  1. This allows you to activate the maps you have gathered, and sacrifice other maps to increase the Tier or Level of your current map. The maximum tier you can increase your map to is 20.
+  1. This allows you to activate the maps you have gathered, and sacrifice other maps to increase the Tier or Level of your current map. The maximum tier you can increase your map to is 5.
 
   2. The map device requires 2500 fuel.
 
