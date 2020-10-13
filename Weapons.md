@@ -12,7 +12,7 @@ There are currently 6 types of weapons with different properties and energy cost
 | Sword                 | x1            | Melee         | 2             | 0      	|
 | Hammer                | x1            | Melee AoE     | 10            | 0     	|
 | Axe                   | x2            | Melee         | 8             | 0     	|
-| Staff                 | x2            | Ranged        | 6             | 3     	|
+| Staff                 | x2            | Melee         | 6             | 3     	|
 | Crossbow              | x2            | Ranged        | 6             | 0     	|
 | Bow                   | x4            | Ranged        | 18            | 0     	|
 
