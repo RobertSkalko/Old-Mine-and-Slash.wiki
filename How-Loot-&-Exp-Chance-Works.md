@@ -10,6 +10,4 @@ For more in depth:
 * loot chance is massively reduced in slimes
 * loot chance can be increased with special stats like +% unique gear drops
 * loot chance is NOT affected by LOOTING
-* adventure maps increase loot chance
-* adventure maps also increase chance for higher rarities of gear
 * <lvl 5 players that kill <lvl 5 mobs get double loot as newbie bonus
