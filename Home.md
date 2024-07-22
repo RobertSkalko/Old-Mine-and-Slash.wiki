@@ -1,3 +1,5 @@
+### THIS WIKI IS FOR OLDER MINE AND SLASH VERSION! IF YOU'RE PLAYING 1.20.1 AND ABOVE, [USE THIS ONE](https://github.com/RobertSkalko/Mine-And-Slash-Rework/wiki)
+
 > The Mine-and-Slash wiki is a work in progress and therefore is subject to change. Feel free to browse though, and please check back for updates.
 
 # Welcome to the Mine and Slash Wiki!
