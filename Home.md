@@ -1,9 +1,17 @@
 ### THIS WIKI IS FOR OLDER MINE AND SLASH VERSION! IF YOU'RE PLAYING 1.20.1 AND ABOVE, [USE THIS ONE](https://github.com/RobertSkalko/Mine-And-Slash-Rework/wiki)
 
+
+***
+
+
 > The Mine-and-Slash wiki is a work in progress and therefore is subject to change. Feel free to browse though, and please check back for updates.
 
 # Welcome to the Mine and Slash Wiki!
 ![Mine-and-Slash logo](https://i.ibb.co/Vv4cwgs/6f2e282b44f090f9b964ba921d9beded27540020246065af2c884504679a4056612e0c10b48f58627624208a11fc848806530ad1489c8c80fea1517e2f850215c5c7037426bb0fb0e8200a5e.png)
+
+
+***
+
 
 **This wiki always be about the latest version of Mine and Slash**
 
