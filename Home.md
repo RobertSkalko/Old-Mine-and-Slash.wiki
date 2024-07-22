@@ -1,5 +1,8 @@
+# WARNING
+
 ### THIS WIKI IS FOR OLDER MINE AND SLASH VERSION! IF YOU'RE PLAYING 1.20.1 AND ABOVE, [USE THIS ONE](https://github.com/RobertSkalko/Mine-And-Slash-Rework/wiki)
 
+# WARNING
 
 ***
 
